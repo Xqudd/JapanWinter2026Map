@@ -1,0 +1,3380 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 1,
+        "region": "Travel",
+        "mode": "flight",
+        "from_id": "jax",
+        "to_id": "atl",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.688,
+            30.494
+          ],
+          [
+            -84.427,
+            33.64
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 2,
+        "region": "Kansai",
+        "mode": "flight",
+        "from_id": "hnd",
+        "to_id": "ukb",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.78,
+            35.549
+          ],
+          [
+            135.224,
+            34.633
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 2,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "ukb",
+        "to_id": "kobe_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.224,
+            34.633
+          ],
+          [
+            135.169,
+            34.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 3,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "kobe_hotel",
+        "to_id": "kobe_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.169,
+            34.681
+          ],
+          [
+            135.178,
+            34.6796
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 3,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "kobe_st",
+        "to_id": "shin_kobe",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.178,
+            34.6796
+          ],
+          [
+            135.195,
+            34.707
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 3,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "shin_kobe",
+        "to_id": "kitano",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.195,
+            34.707
+          ],
+          [
+            135.19,
+            34.702
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 3,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "kitano",
+        "to_id": "ikuta",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.19,
+            34.702
+          ],
+          [
+            135.191,
+            34.694
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 3,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "ikuta",
+        "to_id": "beef",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.191,
+            34.694
+          ],
+          [
+            135.188,
+            34.693
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 3,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "beef",
+        "to_id": "chinatown",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.188,
+            34.693
+          ],
+          [
+            135.188,
+            34.688
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 3,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "chinatown",
+        "to_id": "meriken",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.188,
+            34.688
+          ],
+          [
+            135.189,
+            34.682
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 3,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "meriken",
+        "to_id": "harbor",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.189,
+            34.682
+          ],
+          [
+            135.184,
+            34.68
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 3,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "harbor",
+        "to_id": "kobe_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.184,
+            34.68
+          ],
+          [
+            135.178,
+            34.6796
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 3,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "kobe_st",
+        "to_id": "ako_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.178,
+            34.6796
+          ],
+          [
+            134.393,
+            34.757
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 3,
+        "region": "Kansai",
+        "mode": "car",
+        "from_id": "ako_st",
+        "to_id": "ako_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            134.393,
+            34.757
+          ],
+          [
+            134.402,
+            34.737
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 4,
+        "region": "Kansai",
+        "mode": "car",
+        "from_id": "ako_hotel",
+        "to_id": "ako_castle",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            134.402,
+            34.737
+          ],
+          [
+            134.39,
+            34.748
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 4,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "ako_castle",
+        "to_id": "ako_museum",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            134.39,
+            34.748
+          ],
+          [
+            134.39,
+            34.749
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 4,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "ako_museum",
+        "to_id": "ako_festival",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            134.39,
+            34.749
+          ],
+          [
+            134.392,
+            34.752
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 4,
+        "region": "Kansai",
+        "mode": "car",
+        "from_id": "ako_festival",
+        "to_id": "ako_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            134.392,
+            34.752
+          ],
+          [
+            134.402,
+            34.737
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 5,
+        "region": "Kansai",
+        "mode": "car",
+        "from_id": "ako_hotel",
+        "to_id": "ako_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            134.402,
+            34.737
+          ],
+          [
+            134.393,
+            34.757
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 5,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "ako_st",
+        "to_id": "himeji_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            134.393,
+            34.757
+          ],
+          [
+            134.69,
+            34.827
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 5,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "himeji_st",
+        "to_id": "himeji",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            134.69,
+            34.827
+          ],
+          [
+            134.694,
+            34.839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 5,
+        "region": "Kansai",
+        "mode": "bus",
+        "from_id": "himeji",
+        "to_id": "engyo",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            134.694,
+            34.839
+          ],
+          [
+            134.645,
+            34.876
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 5,
+        "region": "Kansai",
+        "mode": "bus",
+        "from_id": "engyo",
+        "to_id": "iseya",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            134.645,
+            34.876
+          ],
+          [
+            134.692,
+            34.832
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 5,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "iseya",
+        "to_id": "himeji_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            134.692,
+            34.832
+          ],
+          [
+            134.69,
+            34.827
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 5,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "himeji_st",
+        "to_id": "kyoto_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            134.69,
+            34.827
+          ],
+          [
+            135.758,
+            34.985
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 5,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "kyoto_st",
+        "to_id": "kyoto_tower_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.758,
+            34.985
+          ],
+          [
+            135.759,
+            34.987
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 6,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "kyoto_tower_hotel",
+        "to_id": "bamboo",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.759,
+            34.987
+          ],
+          [
+            135.672,
+            35.017
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 6,
+        "region": "Kansai",
+        "mode": "car",
+        "from_id": "bamboo",
+        "to_id": "kinkaku",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.672,
+            35.017
+          ],
+          [
+            135.729,
+            35.039
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 6,
+        "region": "Kansai",
+        "mode": "car",
+        "from_id": "kinkaku",
+        "to_id": "kiyomizu",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.729,
+            35.039
+          ],
+          [
+            135.785,
+            34.995
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 6,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "kiyomizu",
+        "to_id": "higashiyama",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.785,
+            34.995
+          ],
+          [
+            135.78,
+            34.998
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 6,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "higashiyama",
+        "to_id": "kennin",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.78,
+            34.998
+          ],
+          [
+            135.774,
+            35
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 6,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "kennin",
+        "to_id": "gion",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.774,
+            35
+          ],
+          [
+            135.775,
+            35.003
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 6,
+        "region": "Kansai",
+        "mode": "car",
+        "from_id": "gion",
+        "to_id": "samurai",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.775,
+            35.003
+          ],
+          [
+            135.768,
+            35.005
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 6,
+        "region": "Kansai",
+        "mode": "car",
+        "from_id": "samurai",
+        "to_id": "nijo",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.768,
+            35.005
+          ],
+          [
+            135.748,
+            35.014
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 6,
+        "region": "Kansai",
+        "mode": "car",
+        "from_id": "nijo",
+        "to_id": "kakigori",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.748,
+            35.014
+          ],
+          [
+            135.738,
+            35.014
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 6,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "kakigori",
+        "to_id": "kyoto_tower",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.738,
+            35.014
+          ],
+          [
+            135.759,
+            34.987
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 6,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "kyoto_tower",
+        "to_id": "kyoto_tower_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.759,
+            34.987
+          ],
+          [
+            135.759,
+            34.987
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 7,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "kyoto_tower_hotel",
+        "to_id": "nara_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.759,
+            34.987
+          ],
+          [
+            135.819,
+            34.68
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 7,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "nara_st",
+        "to_id": "nara_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.819,
+            34.68
+          ],
+          [
+            135.818,
+            34.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 7,
+        "region": "Kansai",
+        "mode": "bus",
+        "from_id": "nara_hotel",
+        "to_id": "kasuga",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.818,
+            34.681
+          ],
+          [
+            135.849,
+            34.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 7,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "kasuga",
+        "to_id": "onmatsuri",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.849,
+            34.681
+          ],
+          [
+            135.839,
+            34.682
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 7,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "onmatsuri",
+        "to_id": "nara_park",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.839,
+            34.682
+          ],
+          [
+            135.844,
+            34.685
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 7,
+        "region": "Kansai",
+        "mode": "bus",
+        "from_id": "nara_park",
+        "to_id": "nara_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.844,
+            34.685
+          ],
+          [
+            135.818,
+            34.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 8,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "nara_hotel",
+        "to_id": "horyuji",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.818,
+            34.681
+          ],
+          [
+            135.734,
+            34.614
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 8,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "horyuji",
+        "to_id": "nara_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.734,
+            34.614
+          ],
+          [
+            135.819,
+            34.68
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 8,
+        "region": "Kansai",
+        "mode": "bus",
+        "from_id": "nara_st",
+        "to_id": "todaiji",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.819,
+            34.68
+          ],
+          [
+            135.84,
+            34.689
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 8,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "todaiji",
+        "to_id": "nara_park",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.84,
+            34.689
+          ],
+          [
+            135.844,
+            34.685
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 8,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "nara_park",
+        "to_id": "kofuku",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.844,
+            34.685
+          ],
+          [
+            135.832,
+            34.683
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 8,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "kofuku",
+        "to_id": "mochi",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.832,
+            34.683
+          ],
+          [
+            135.829,
+            34.682
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 8,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "mochi",
+        "to_id": "nara_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.829,
+            34.682
+          ],
+          [
+            135.818,
+            34.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 9,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "nara_hotel",
+        "to_id": "mochi",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.818,
+            34.681
+          ],
+          [
+            135.829,
+            34.682
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 9,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "mochi",
+        "to_id": "naramachi",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.829,
+            34.682
+          ],
+          [
+            135.83,
+            34.675
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 9,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "naramachi",
+        "to_id": "nara_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.83,
+            34.675
+          ],
+          [
+            135.818,
+            34.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 9,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "nara_hotel",
+        "to_id": "kyoto_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.818,
+            34.681
+          ],
+          [
+            135.758,
+            34.985
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 9,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "kyoto_st",
+        "to_id": "she",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.758,
+            34.985
+          ],
+          [
+            135.761,
+            34.974
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 10,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "she",
+        "to_id": "inari",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.761,
+            34.974
+          ],
+          [
+            135.772,
+            34.967
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 10,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "inari",
+        "to_id": "nishiki",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.772,
+            34.967
+          ],
+          [
+            135.765,
+            35.005
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 10,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "nishiki",
+        "to_id": "teramachi",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.765,
+            35.005
+          ],
+          [
+            135.768,
+            35.006
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 10,
+        "region": "Kansai",
+        "mode": "walk",
+        "from_id": "teramachi",
+        "to_id": "pontocho",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.768,
+            35.006
+          ],
+          [
+            135.771,
+            35.006
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 10,
+        "region": "Kansai",
+        "mode": "rail",
+        "from_id": "pontocho",
+        "to_id": "she",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.771,
+            35.006
+          ],
+          [
+            135.761,
+            34.974
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 11,
+        "region": "Chubu",
+        "mode": "walk",
+        "from_id": "she",
+        "to_id": "toji",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.761,
+            34.974
+          ],
+          [
+            135.747,
+            34.98
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 11,
+        "region": "Chubu",
+        "mode": "walk",
+        "from_id": "toji",
+        "to_id": "she",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.747,
+            34.98
+          ],
+          [
+            135.761,
+            34.974
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 11,
+        "region": "Chubu",
+        "mode": "car",
+        "from_id": "she",
+        "to_id": "kyoto_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.761,
+            34.974
+          ],
+          [
+            135.758,
+            34.985
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 11,
+        "region": "Chubu",
+        "mode": "rail",
+        "from_id": "kyoto_st",
+        "to_id": "nagoya",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.758,
+            34.985
+          ],
+          [
+            136.882,
+            35.171
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 11,
+        "region": "Chubu",
+        "mode": "rail",
+        "from_id": "nagoya",
+        "to_id": "nagano",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            136.882,
+            35.171
+          ],
+          [
+            138.188,
+            36.643
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 11,
+        "region": "Chubu",
+        "mode": "rail",
+        "from_id": "nagano",
+        "to_id": "nakano_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            138.188,
+            36.643
+          ],
+          [
+            138.365,
+            36.745
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 11,
+        "region": "Chubu",
+        "mode": "car",
+        "from_id": "nakano_st",
+        "to_id": "nakano_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            138.365,
+            36.745
+          ],
+          [
+            138.369,
+            36.758
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 12,
+        "region": "Chubu",
+        "mode": "rail",
+        "from_id": "nakano_hotel",
+        "to_id": "nagano",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            138.369,
+            36.758
+          ],
+          [
+            138.188,
+            36.643
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 12,
+        "region": "Chubu",
+        "mode": "rail",
+        "from_id": "nagano",
+        "to_id": "matsumoto_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            138.188,
+            36.643
+          ],
+          [
+            137.964,
+            36.23
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 12,
+        "region": "Chubu",
+        "mode": "walk",
+        "from_id": "matsumoto_st",
+        "to_id": "matsumoto",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            137.964,
+            36.23
+          ],
+          [
+            137.969,
+            36.239
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 12,
+        "region": "Chubu",
+        "mode": "walk",
+        "from_id": "matsumoto",
+        "to_id": "nawate",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            137.969,
+            36.239
+          ],
+          [
+            137.97,
+            36.234
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 12,
+        "region": "Chubu",
+        "mode": "rail",
+        "from_id": "nawate",
+        "to_id": "nagano",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            137.97,
+            36.234
+          ],
+          [
+            138.188,
+            36.643
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 12,
+        "region": "Chubu",
+        "mode": "rail",
+        "from_id": "nagano",
+        "to_id": "nakano_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            138.188,
+            36.643
+          ],
+          [
+            138.369,
+            36.758
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 13,
+        "region": "Chubu",
+        "mode": "rail",
+        "from_id": "nakano_hotel",
+        "to_id": "nagano",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            138.369,
+            36.758
+          ],
+          [
+            138.188,
+            36.643
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 13,
+        "region": "Chubu",
+        "mode": "bus",
+        "from_id": "nagano",
+        "to_id": "monkeys",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            138.188,
+            36.643
+          ],
+          [
+            138.463,
+            36.732
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 13,
+        "region": "Chubu",
+        "mode": "bus",
+        "from_id": "monkeys",
+        "to_id": "nagano",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            138.463,
+            36.732
+          ],
+          [
+            138.188,
+            36.643
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 13,
+        "region": "Chubu",
+        "mode": "rail",
+        "from_id": "nagano",
+        "to_id": "nagoya",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            138.188,
+            36.643
+          ],
+          [
+            136.882,
+            35.171
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 13,
+        "region": "Chubu",
+        "mode": "rail",
+        "from_id": "nagoya",
+        "to_id": "ngo",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            136.882,
+            35.171
+          ],
+          [
+            136.805,
+            34.858
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 13,
+        "region": "Chubu",
+        "mode": "walk",
+        "from_id": "ngo",
+        "to_id": "toyoko",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            136.805,
+            34.858
+          ],
+          [
+            136.813,
+            34.865
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 14,
+        "region": "Hokkaido",
+        "mode": "walk",
+        "from_id": "toyoko",
+        "to_id": "ngo",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            136.813,
+            34.865
+          ],
+          [
+            136.805,
+            34.858
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 14,
+        "region": "Hokkaido",
+        "mode": "flight",
+        "from_id": "ngo",
+        "to_id": "cts",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            136.805,
+            34.858
+          ],
+          [
+            141.692,
+            42.775
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 14,
+        "region": "Hokkaido",
+        "mode": "bus",
+        "from_id": "cts",
+        "to_id": "hirafu",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            141.692,
+            42.775
+          ],
+          [
+            140.7,
+            42.862
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 14,
+        "region": "Hokkaido",
+        "mode": "car",
+        "from_id": "hirafu",
+        "to_id": "myeco",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.7,
+            42.862
+          ],
+          [
+            140.721,
+            42.862
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 14,
+        "region": "Hokkaido",
+        "mode": "car",
+        "from_id": "myeco",
+        "to_id": "ski_rental",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.721,
+            42.862
+          ],
+          [
+            140.705,
+            42.859
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 14,
+        "region": "Hokkaido",
+        "mode": "car",
+        "from_id": "ski_rental",
+        "to_id": "hirafu",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.705,
+            42.859
+          ],
+          [
+            140.7,
+            42.862
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 14,
+        "region": "Hokkaido",
+        "mode": "car",
+        "from_id": "hirafu",
+        "to_id": "myeco",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.7,
+            42.862
+          ],
+          [
+            140.721,
+            42.862
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 15,
+        "region": "Hokkaido",
+        "mode": "car",
+        "from_id": "myeco",
+        "to_id": "hirafu_ski",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.721,
+            42.862
+          ],
+          [
+            140.699,
+            42.861
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 15,
+        "region": "Hokkaido",
+        "mode": "car",
+        "from_id": "hirafu_ski",
+        "to_id": "village",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.699,
+            42.861
+          ],
+          [
+            140.676,
+            42.849
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 15,
+        "region": "Hokkaido",
+        "mode": "car",
+        "from_id": "village",
+        "to_id": "myeco",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.676,
+            42.849
+          ],
+          [
+            140.721,
+            42.862
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 16,
+        "region": "Hokkaido",
+        "mode": "car",
+        "from_id": "myeco",
+        "to_id": "annupuri",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.721,
+            42.862
+          ],
+          [
+            140.645,
+            42.848
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 16,
+        "region": "Hokkaido",
+        "mode": "ski",
+        "from_id": "annupuri",
+        "to_id": "village",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.645,
+            42.848
+          ],
+          [
+            140.676,
+            42.849
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 16,
+        "region": "Hokkaido",
+        "mode": "ski",
+        "from_id": "village",
+        "to_id": "hanazono",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.676,
+            42.849
+          ],
+          [
+            140.699,
+            42.891
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 16,
+        "region": "Hokkaido",
+        "mode": "car",
+        "from_id": "hanazono",
+        "to_id": "myeco",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.699,
+            42.891
+          ],
+          [
+            140.721,
+            42.862
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 17,
+        "region": "Hokkaido",
+        "mode": "car",
+        "from_id": "myeco",
+        "to_id": "hirafu",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.721,
+            42.862
+          ],
+          [
+            140.7,
+            42.862
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 17,
+        "region": "Hokkaido",
+        "mode": "car",
+        "from_id": "hirafu",
+        "to_id": "cts",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.7,
+            42.862
+          ],
+          [
+            141.692,
+            42.775
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 17,
+        "region": "Hokkaido",
+        "mode": "rail",
+        "from_id": "cts",
+        "to_id": "sapporo_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            141.692,
+            42.775
+          ],
+          [
+            141.351,
+            43.068
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 17,
+        "region": "Hokkaido",
+        "mode": "walk",
+        "from_id": "sapporo_st",
+        "to_id": "sapporo_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            141.351,
+            43.068
+          ],
+          [
+            141.346,
+            43.076
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 17,
+        "region": "Hokkaido",
+        "mode": "walk",
+        "from_id": "sapporo_hotel",
+        "to_id": "sapporo_market",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            141.346,
+            43.076
+          ],
+          [
+            141.357,
+            43.058
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 17,
+        "region": "Hokkaido",
+        "mode": "walk",
+        "from_id": "sapporo_market",
+        "to_id": "sapporo_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            141.357,
+            43.058
+          ],
+          [
+            141.346,
+            43.076
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 18,
+        "region": "Hokkaido",
+        "mode": "walk",
+        "from_id": "sapporo_hotel",
+        "to_id": "sapporo_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            141.346,
+            43.076
+          ],
+          [
+            141.351,
+            43.068
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 18,
+        "region": "Hokkaido",
+        "mode": "rail",
+        "from_id": "sapporo_st",
+        "to_id": "hakodate_st",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            141.351,
+            43.068
+          ],
+          [
+            140.726,
+            41.774
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 18,
+        "region": "Hokkaido",
+        "mode": "walk",
+        "from_id": "hakodate_st",
+        "to_id": "hakodate_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.726,
+            41.774
+          ],
+          [
+            140.737,
+            41.773
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 18,
+        "region": "Hokkaido",
+        "mode": "walk",
+        "from_id": "hakodate_hotel",
+        "to_id": "motomachi",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.737,
+            41.773
+          ],
+          [
+            140.713,
+            41.764
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 18,
+        "region": "Hokkaido",
+        "mode": "walk",
+        "from_id": "motomachi",
+        "to_id": "hakodate_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.713,
+            41.764
+          ],
+          [
+            140.737,
+            41.773
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 19,
+        "region": "Hokkaido",
+        "mode": "walk",
+        "from_id": "hakodate_hotel",
+        "to_id": "morning_market",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.737,
+            41.773
+          ],
+          [
+            140.725,
+            41.773
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 19,
+        "region": "Hokkaido",
+        "mode": "rail",
+        "from_id": "morning_market",
+        "to_id": "goryokaku",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.725,
+            41.773
+          ],
+          [
+            140.756,
+            41.797
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 19,
+        "region": "Hokkaido",
+        "mode": "rail",
+        "from_id": "goryokaku",
+        "to_id": "motomachi",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.756,
+            41.797
+          ],
+          [
+            140.713,
+            41.764
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 19,
+        "region": "Hokkaido",
+        "mode": "walk",
+        "from_id": "motomachi",
+        "to_id": "mt_hakodate",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.713,
+            41.764
+          ],
+          [
+            140.711,
+            41.759
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 19,
+        "region": "Hokkaido",
+        "mode": "walk",
+        "from_id": "mt_hakodate",
+        "to_id": "hakodate_hotel",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.711,
+            41.759
+          ],
+          [
+            140.737,
+            41.773
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 20,
+        "region": "Tokyo",
+        "mode": "car",
+        "from_id": "hakodate_hotel",
+        "to_id": "hkd",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.737,
+            41.773
+          ],
+          [
+            140.822,
+            41.77
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 20,
+        "region": "Tokyo",
+        "mode": "flight",
+        "from_id": "hkd",
+        "to_id": "hnd",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.822,
+            41.77
+          ],
+          [
+            139.78,
+            35.549
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 20,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "hnd",
+        "to_id": "tokyo",
+        "status": "planned",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.78,
+            35.549
+          ],
+          [
+            139.767,
+            35.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 21,
+        "region": "Tokyo",
+        "mode": "walk",
+        "from_id": "tokyo",
+        "to_id": "shibuya",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.767,
+            35.681
+          ],
+          [
+            139.7,
+            35.659
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 21,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "shibuya",
+        "to_id": "tokyo",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.7,
+            35.659
+          ],
+          [
+            139.767,
+            35.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 22,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "tokyo",
+        "to_id": "meiji",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.767,
+            35.681
+          ],
+          [
+            139.699,
+            35.676
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 22,
+        "region": "Tokyo",
+        "mode": "walk",
+        "from_id": "meiji",
+        "to_id": "asakusa",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.699,
+            35.676
+          ],
+          [
+            139.796,
+            35.714
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 22,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "asakusa",
+        "to_id": "tokyo",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.796,
+            35.714
+          ],
+          [
+            139.767,
+            35.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 23,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "tokyo",
+        "to_id": "ueno",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.767,
+            35.681
+          ],
+          [
+            139.774,
+            35.715
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 23,
+        "region": "Tokyo",
+        "mode": "walk",
+        "from_id": "ueno",
+        "to_id": "akihabara",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.774,
+            35.715
+          ],
+          [
+            139.774,
+            35.698
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 23,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "akihabara",
+        "to_id": "tokyo",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.774,
+            35.698
+          ],
+          [
+            139.767,
+            35.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 24,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "tokyo",
+        "to_id": "yokohama",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.767,
+            35.681
+          ],
+          [
+            139.635,
+            35.457
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 24,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "yokohama",
+        "to_id": "tokyo",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.635,
+            35.457
+          ],
+          [
+            139.767,
+            35.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 25,
+        "region": "Tokyo",
+        "mode": "walk",
+        "from_id": "tokyo",
+        "to_id": "shinjuku",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.767,
+            35.681
+          ],
+          [
+            139.7,
+            35.69
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 25,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "shinjuku",
+        "to_id": "tokyo",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.7,
+            35.69
+          ],
+          [
+            139.767,
+            35.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 26,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "tokyo",
+        "to_id": "kawaguchi",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.767,
+            35.681
+          ],
+          [
+            138.769,
+            35.499
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 26,
+        "region": "Tokyo",
+        "mode": "walk",
+        "from_id": "kawaguchi",
+        "to_id": "lawson",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            138.769,
+            35.499
+          ],
+          [
+            138.769,
+            35.498
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 26,
+        "region": "Tokyo",
+        "mode": "walk",
+        "from_id": "lawson",
+        "to_id": "lake",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            138.769,
+            35.498
+          ],
+          [
+            138.758,
+            35.517
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 26,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "lake",
+        "to_id": "tokyo",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            138.758,
+            35.517
+          ],
+          [
+            139.767,
+            35.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 27,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "tokyo",
+        "to_id": "shibuya",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.767,
+            35.681
+          ],
+          [
+            139.7,
+            35.659
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 27,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "shibuya",
+        "to_id": "tokyo",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.7,
+            35.659
+          ],
+          [
+            139.767,
+            35.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 28,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "tokyo",
+        "to_id": "asakusa",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.767,
+            35.681
+          ],
+          [
+            139.796,
+            35.714
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 28,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "asakusa",
+        "to_id": "tokyo",
+        "status": "flexible",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.796,
+            35.714
+          ],
+          [
+            139.767,
+            35.681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 30,
+        "region": "Tokyo",
+        "mode": "rail",
+        "from_id": "tokyo",
+        "to_id": "hnd",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.767,
+            35.681
+          ],
+          [
+            139.78,
+            35.549
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 30,
+        "region": "Tokyo",
+        "mode": "flight",
+        "from_id": "hnd",
+        "to_id": "dtw",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.78,
+            35.549
+          ],
+          [
+            -83.355,
+            42.216
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "day": 30,
+        "region": "Tokyo",
+        "mode": "flight",
+        "from_id": "dtw",
+        "to_id": "atl",
+        "status": "booked",
+        "geometry_type": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.355,
+            42.216
+          ],
+          [
+            -84.427,
+            33.64
+          ]
+        ]
+      }
+    }
+  ]
+}

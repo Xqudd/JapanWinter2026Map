@@ -1,0 +1,1476 @@
+{
+  "title": "JapanMap — Winter 2026–27",
+  "updated": "2026-12-01",
+  "days": [
+    {
+      "date": "2026-12-11",
+      "region": "Travel",
+      "title": "Departure from Florida",
+      "summary": "International overnight flight.",
+      "stops": [
+        {
+          "time": "05:00",
+          "place": "jax",
+          "activity": "Delta departure",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "Connection",
+          "place": "atl",
+          "activity": "Connect for Tokyo",
+          "status": "booked",
+          "mode": "flight"
+        }
+      ],
+      "day": 1
+    },
+    {
+      "date": "2026-12-12",
+      "region": "Kansai",
+      "title": "Haneda to Kobe",
+      "summary": "Separate domestic ticket: prioritize the terminal transfer; connection not protected.",
+      "stops": [
+        {
+          "time": "14:05",
+          "place": "hnd",
+          "activity": "Arrive Haneda T3; immigration, customs and transfer to T1",
+          "status": "booked",
+          "mode": "flight"
+        },
+        {
+          "time": "17:40–19:05",
+          "place": "ukb",
+          "activity": "Skymark BC113 Haneda → Kobe",
+          "status": "booked",
+          "mode": "flight"
+        },
+        {
+          "time": "20:10",
+          "place": "kobe_hotel",
+          "activity": "Port Liner via Sannomiya, subway and check-in",
+          "status": "booked",
+          "mode": "rail"
+        }
+      ],
+      "day": 2
+    },
+    {
+      "date": "2026-12-13",
+      "region": "Kansai",
+      "title": "Kobe waterfront → Akō",
+      "summary": "",
+      "stops": [
+        {
+          "time": "07:15",
+          "place": "kobe_hotel",
+          "activity": "Breakfast and checkout",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "08:25",
+          "place": "kobe_st",
+          "activity": "Store luggage",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "09:30–10:45",
+          "place": "shin_kobe",
+          "activity": "Ropeway and waterfall route",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "11:00–11:40",
+          "place": "kitano",
+          "activity": "Historic streets",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "11:55–12:20",
+          "place": "ikuta",
+          "activity": "Shrine visit",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "12:30–13:45",
+          "place": "beef",
+          "activity": "Kobe beef lunch; reservation to verify",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "14:00–14:50",
+          "place": "chinatown",
+          "activity": "Chinatown street food",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "15:05–15:55",
+          "place": "meriken",
+          "activity": "Waterfront and photos",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "16:10–17:30",
+          "place": "harbor",
+          "activity": "Ferris wheel and free time",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "17:45",
+          "place": "kobe_st",
+          "activity": "Retrieve bags and get train food",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "18:42–19:57",
+          "place": "ako_st",
+          "activity": "Working JR departure; verify timetable",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "20:15",
+          "place": "ako_hotel",
+          "activity": "Check-in and dinner",
+          "status": "booked",
+          "mode": "car"
+        }
+      ],
+      "day": 3
+    },
+    {
+      "date": "2026-12-14",
+      "region": "Kansai",
+      "title": "Akō Gishi-sai",
+      "summary": "",
+      "stops": [
+        {
+          "time": "07:15",
+          "place": "ako_hotel",
+          "activity": "Breakfast",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "09:00–09:45",
+          "place": "ako_castle",
+          "activity": "Castle grounds",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "09:45–10:35",
+          "place": "ako_museum",
+          "activity": "History museum",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "10:50–16:00",
+          "place": "ako_festival",
+          "activity": "Festival, parade, lunch and market; exact program TBD",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "17:05",
+          "place": "ako_hotel",
+          "activity": "Rest and dinner",
+          "status": "booked",
+          "mode": "car"
+        }
+      ],
+      "day": 4
+    },
+    {
+      "date": "2026-12-15",
+      "region": "Kansai",
+      "title": "Himeji Castle → Kyoto",
+      "summary": "",
+      "stops": [
+        {
+          "time": "06:45",
+          "place": "ako_hotel",
+          "activity": "Breakfast and checkout",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "08:45",
+          "place": "ako_st",
+          "activity": "Working train departure",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "09:20",
+          "place": "himeji_st",
+          "activity": "Arrival and luggage lockers",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "09:50–12:00",
+          "place": "himeji",
+          "activity": "Castle keep and grounds",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "13:10–15:20",
+          "place": "engyo",
+          "activity": "Ropeway and Engyōji",
+          "status": "planned",
+          "mode": "bus"
+        },
+        {
+          "time": "16:35",
+          "place": "iseya",
+          "activity": "Sweets if time permits",
+          "status": "flexible",
+          "mode": "bus"
+        },
+        {
+          "time": "17:35",
+          "place": "himeji_st",
+          "activity": "Retrieve bags; train buffer",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "18:20–20:00",
+          "place": "kyoto_st",
+          "activity": "Working rail window",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "20:15",
+          "place": "kyoto_tower_hotel",
+          "activity": "Check-in",
+          "status": "booked",
+          "mode": "walk"
+        }
+      ],
+      "day": 5
+    },
+    {
+      "date": "2026-12-16",
+      "region": "Kansai",
+      "title": "Kyoto temple circuit",
+      "summary": "Tight day; taxis assumed. Drop a stop if behind schedule.",
+      "stops": [
+        {
+          "time": "06:10",
+          "place": "kyoto_tower_hotel",
+          "activity": "Early breakfast",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "07:15–08:15",
+          "place": "bamboo",
+          "activity": "Bamboo grove",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "09:00–09:50",
+          "place": "kinkaku",
+          "activity": "Golden Pavilion",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "10:25–11:20",
+          "place": "kiyomizu",
+          "activity": "Temple views",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "11:20–12:20",
+          "place": "higashiyama",
+          "activity": "Historic lanes and lunch",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "12:35–13:15",
+          "place": "kennin",
+          "activity": "Twin Dragons ceiling",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "13:15–13:40",
+          "place": "gion",
+          "activity": "Hanamikoji and browsing",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "14:00–15:00",
+          "place": "samurai",
+          "activity": "Museum timed entry target",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "15:15–16:30",
+          "place": "nijo",
+          "activity": "Castle; protect last entry",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "17:30–18:20",
+          "place": "kakigori",
+          "activity": "Reservation needs confirmation",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "20:00–20:40",
+          "place": "kyoto_tower",
+          "activity": "Observation deck",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "20:50",
+          "place": "kyoto_tower_hotel",
+          "activity": "Return",
+          "status": "booked",
+          "mode": "walk"
+        }
+      ],
+      "day": 6
+    },
+    {
+      "date": "2026-12-17",
+      "region": "Kansai",
+      "title": "Nara On-Matsuri",
+      "summary": "",
+      "stops": [
+        {
+          "time": "06:30",
+          "place": "kyoto_tower_hotel",
+          "activity": "Checkout",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "07:40–08:35",
+          "place": "nara_st",
+          "activity": "Working JR train",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "08:35",
+          "place": "nara_hotel",
+          "activity": "Leave luggage",
+          "status": "booked",
+          "mode": "walk"
+        },
+        {
+          "time": "09:20–10:40",
+          "place": "kasuga",
+          "activity": "Shrine grounds",
+          "status": "planned",
+          "mode": "bus"
+        },
+        {
+          "time": "11:45–14:30",
+          "place": "onmatsuri",
+          "activity": "Noon procession; viewing area TBD",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "14:30–15:15",
+          "place": "nara_park",
+          "activity": "Festival-side free time",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "15:45",
+          "place": "nara_hotel",
+          "activity": "Check-in and evening near station",
+          "status": "booked",
+          "mode": "bus"
+        }
+      ],
+      "day": 7
+    },
+    {
+      "date": "2026-12-18",
+      "region": "Kansai",
+      "title": "Horyuji & Nara temples",
+      "summary": "",
+      "stops": [
+        {
+          "time": "06:40",
+          "place": "nara_hotel",
+          "activity": "Breakfast",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "08:00–10:10",
+          "place": "horyuji",
+          "activity": "Ancient wooden temples",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "11:05",
+          "place": "nara_st",
+          "activity": "Lunch around Sanjo-dori",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "12:15–13:35",
+          "place": "todaiji",
+          "activity": "Great Buddha Hall",
+          "status": "planned",
+          "mode": "bus"
+        },
+        {
+          "time": "13:35–14:25",
+          "place": "nara_park",
+          "activity": "Deer and park",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "14:45–15:45",
+          "place": "kofuku",
+          "activity": "Temple precinct; pagoda covered",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "15:45–17:15",
+          "place": "mochi",
+          "activity": "Shopping and café area",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "17:35",
+          "place": "nara_hotel",
+          "activity": "Rest and dinner",
+          "status": "booked",
+          "mode": "walk"
+        }
+      ],
+      "day": 8
+    },
+    {
+      "date": "2026-12-19",
+      "region": "Kansai",
+      "title": "Naramachi → Kyoto",
+      "summary": "",
+      "stops": [
+        {
+          "time": "08:15",
+          "place": "nara_hotel",
+          "activity": "Checkout; store bags",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "10:00–10:30",
+          "place": "mochi",
+          "activity": "Mochi; demonstration timing varies",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "10:45–16:15",
+          "place": "naramachi",
+          "activity": "Toy museum, lunch and free time",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "16:45",
+          "place": "nara_hotel",
+          "activity": "Retrieve luggage",
+          "status": "booked",
+          "mode": "walk"
+        },
+        {
+          "time": "17:35–18:25",
+          "place": "kyoto_st",
+          "activity": "Working JR train",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "18:45",
+          "place": "she",
+          "activity": "Check-in and dinner",
+          "status": "booked",
+          "mode": "rail"
+        }
+      ],
+      "day": 9
+    },
+    {
+      "date": "2026-12-20",
+      "region": "Kansai",
+      "title": "Fushimi Inari & friend time",
+      "summary": "",
+      "stops": [
+        {
+          "time": "06:20",
+          "place": "she",
+          "activity": "Breakfast",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "07:05–10:15",
+          "place": "inari",
+          "activity": "Torii hike and food",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "11:05–12:30",
+          "place": "nishiki",
+          "activity": "Market lunch",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "12:30–14:00",
+          "place": "teramachi",
+          "activity": "Free time",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "14:30–20:30",
+          "place": "pontocho",
+          "activity": "Protected friend time; location to agree",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "22:45",
+          "place": "she",
+          "activity": "Return",
+          "status": "booked",
+          "mode": "rail"
+        }
+      ],
+      "day": 10
+    },
+    {
+      "date": "2026-12-21",
+      "region": "Chubu",
+      "title": "Tōji market → Nagano",
+      "summary": "Train reservations and tight Nagoya connection need verification.",
+      "stops": [
+        {
+          "time": "06:45",
+          "place": "she",
+          "activity": "Breakfast and checkout; leave bags",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "08:05–11:45",
+          "place": "toji",
+          "activity": "Kōbō-ichi market",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "12:10",
+          "place": "she",
+          "activity": "Retrieve bags",
+          "status": "booked",
+          "mode": "walk"
+        },
+        {
+          "time": "13:00",
+          "place": "kyoto_st",
+          "activity": "Lunch, ekiben and platform buffer",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "15:07–15:42",
+          "place": "nagoya",
+          "activity": "Hikari 712 proposal",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "16:00–19:00",
+          "place": "nagano",
+          "activity": "Shinano 19 proposal; 18-minute transfer",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "19:20–20:10",
+          "place": "nakano_st",
+          "activity": "Nagano Dentetsu",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "20:25",
+          "place": "nakano_hotel",
+          "activity": "Check-in",
+          "status": "booked",
+          "mode": "car"
+        }
+      ],
+      "day": 11
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Chubu",
+      "title": "Matsumoto day trip",
+      "summary": "",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "nakano_hotel",
+          "activity": "Breakfast",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "Morning",
+          "place": "nagano",
+          "activity": "Transfer to JR",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "Morning",
+          "place": "matsumoto_st",
+          "activity": "Limited express proposal",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "Daytime",
+          "place": "matsumoto",
+          "activity": "Castle",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "Afternoon",
+          "place": "nawate",
+          "activity": "Old-town shopping and lunch",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "Evening",
+          "place": "nagano",
+          "activity": "Return via Nagano",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "Evening",
+          "place": "nakano_hotel",
+          "activity": "Hotel",
+          "status": "booked",
+          "mode": "rail"
+        }
+      ],
+      "day": 12
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Chubu",
+      "title": "Snow monkeys → Chubu airport",
+      "summary": "Tour timing is unresolved; protect the rail connection and airport hotel check-in.",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "nakano_hotel",
+          "activity": "Checkout and luggage logistics",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "Morning",
+          "place": "nagano",
+          "activity": "Tour meeting area; voucher required",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "Daytime",
+          "place": "monkeys",
+          "activity": "Booked snow monkey tour",
+          "status": "booked",
+          "mode": "bus"
+        },
+        {
+          "time": "17:30 target",
+          "place": "nagano",
+          "activity": "Tour return; verify exact end time",
+          "status": "planned",
+          "mode": "bus"
+        },
+        {
+          "time": "18:11–21:21",
+          "place": "nagoya",
+          "activity": "Shinano 24 proposal",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "21:40–22:25",
+          "place": "ngo",
+          "activity": "Meitetsu working connection",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "22:40",
+          "place": "toyoko",
+          "activity": "Check-in; call hotel if late",
+          "status": "booked",
+          "mode": "walk"
+        }
+      ],
+      "day": 13
+    },
+    {
+      "date": "2026-12-24",
+      "region": "Hokkaido",
+      "title": "Fly to Hokkaido · Niseko arrival",
+      "summary": "",
+      "stops": [
+        {
+          "time": "05:10",
+          "place": "toyoko",
+          "activity": "Checkout",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "07:10",
+          "place": "ngo",
+          "activity": "Peach MM461 departure",
+          "status": "booked",
+          "mode": "walk"
+        },
+        {
+          "time": "08:55",
+          "place": "cts",
+          "activity": "Arrival",
+          "status": "booked",
+          "mode": "flight"
+        },
+        {
+          "time": "~13:15",
+          "place": "hirafu",
+          "activity": "Resort arrival; current user estimate",
+          "status": "planned",
+          "mode": "bus"
+        },
+        {
+          "time": "Afternoon",
+          "place": "myeco",
+          "activity": "Drop bags and check in",
+          "status": "booked",
+          "mode": "car"
+        },
+        {
+          "time": "Afternoon",
+          "place": "ski_rental",
+          "activity": "Rental pickup/fitting if convenient; vendor TBD",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "Evening",
+          "place": "hirafu",
+          "activity": "Dinner and flexible evening; no required night skiing",
+          "status": "flexible",
+          "mode": "car"
+        },
+        {
+          "time": "Night",
+          "place": "myeco",
+          "activity": "Return",
+          "status": "booked",
+          "mode": "car"
+        }
+      ],
+      "day": 14
+    },
+    {
+      "date": "2026-12-25",
+      "region": "Hokkaido",
+      "title": "Christmas ski day",
+      "summary": "Two-day pass payment reported received; confirm rental and resort hours.",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "myeco",
+          "activity": "Breakfast and shuttle",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "Daytime",
+          "place": "hirafu_ski",
+          "activity": "Day 1 all-mountain pass; ski / snowboard",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "Evening",
+          "place": "village",
+          "activity": "Hilton Christmas fireworks/event target around 21:00; verify",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "Night",
+          "place": "myeco",
+          "activity": "Return",
+          "status": "booked",
+          "mode": "car"
+        }
+      ],
+      "day": 15
+    },
+    {
+      "date": "2026-12-26",
+      "region": "Hokkaido",
+      "title": "All-mountain ski day",
+      "summary": "Resort links depend on weather, terrain ability and lift operations. No fixed ski-run routing.",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "myeco",
+          "activity": "Start",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "Daytime",
+          "place": "annupuri",
+          "activity": "Explore resort as terrain and weather allow",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "Daytime",
+          "place": "village",
+          "activity": "Niseko Village",
+          "status": "flexible",
+          "mode": "ski"
+        },
+        {
+          "time": "Daytime",
+          "place": "hanazono",
+          "activity": "Hanazono; fireworks evening timing to verify",
+          "status": "planned",
+          "mode": "ski"
+        },
+        {
+          "time": "Night",
+          "place": "myeco",
+          "activity": "Return",
+          "status": "booked",
+          "mode": "car"
+        }
+      ],
+      "day": 16
+    },
+    {
+      "date": "2026-12-27",
+      "region": "Hokkaido",
+      "title": "Niseko → Sapporo",
+      "summary": "",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "myeco",
+          "activity": "Checkout and equipment return",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "By 14:00",
+          "place": "hirafu",
+          "activity": "Depart Niseko; group airport transfer deadline",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "17:30 target",
+          "place": "cts",
+          "activity": "Group departure flight connection; not the primary travelers’ flight",
+          "status": "planned",
+          "mode": "car"
+        },
+        {
+          "time": "Evening",
+          "place": "sapporo_st",
+          "activity": "Continue to Sapporo; ground transport TBD",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "Evening",
+          "place": "sapporo_hotel",
+          "activity": "Check-in",
+          "status": "booked",
+          "mode": "walk"
+        },
+        {
+          "time": "Evening",
+          "place": "sapporo_market",
+          "activity": "Seafood / central city if time allows",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "Night",
+          "place": "sapporo_hotel",
+          "activity": "Return",
+          "status": "booked",
+          "mode": "walk"
+        }
+      ],
+      "day": 17
+    },
+    {
+      "date": "2026-12-28",
+      "region": "Hokkaido",
+      "title": "Sapporo → Hakodate",
+      "summary": "",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "sapporo_hotel",
+          "activity": "Checkout",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "Morning",
+          "place": "sapporo_st",
+          "activity": "Train departure; time TBD",
+          "status": "planned",
+          "mode": "walk"
+        },
+        {
+          "time": "Afternoon",
+          "place": "hakodate_st",
+          "activity": "Arrive Hakodate",
+          "status": "planned",
+          "mode": "rail"
+        },
+        {
+          "time": "Afternoon",
+          "place": "hakodate_hotel",
+          "activity": "Check-in",
+          "status": "booked",
+          "mode": "walk"
+        },
+        {
+          "time": "Evening",
+          "place": "motomachi",
+          "activity": "Waterfront exploration",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "Night",
+          "place": "hakodate_hotel",
+          "activity": "Return",
+          "status": "booked",
+          "mode": "walk"
+        }
+      ],
+      "day": 18
+    },
+    {
+      "date": "2026-12-29",
+      "region": "Hokkaido",
+      "title": "Hakodate sightseeing",
+      "summary": "",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "hakodate_hotel",
+          "activity": "Start",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "Morning",
+          "place": "morning_market",
+          "activity": "Seafood breakfast",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "Daytime",
+          "place": "goryokaku",
+          "activity": "Star fort and tower",
+          "status": "flexible",
+          "mode": "rail"
+        },
+        {
+          "time": "Afternoon",
+          "place": "motomachi",
+          "activity": "Historic streets and warehouses",
+          "status": "flexible",
+          "mode": "rail"
+        },
+        {
+          "time": "Evening",
+          "place": "mt_hakodate",
+          "activity": "Ropeway and night view; weather dependent",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "Night",
+          "place": "hakodate_hotel",
+          "activity": "Return",
+          "status": "booked",
+          "mode": "walk"
+        }
+      ],
+      "day": 19
+    },
+    {
+      "date": "2026-12-30",
+      "region": "Tokyo",
+      "title": "Hakodate → Tokyo",
+      "summary": "",
+      "stops": [
+        {
+          "time": "Early morning",
+          "place": "hakodate_hotel",
+          "activity": "Checkout",
+          "status": "booked",
+          "mode": "none"
+        },
+        {
+          "time": "09:05",
+          "place": "hkd",
+          "activity": "Air Do departure",
+          "status": "booked",
+          "mode": "car"
+        },
+        {
+          "time": "10:35",
+          "place": "hnd",
+          "activity": "Arrive Tokyo",
+          "status": "booked",
+          "mode": "flight"
+        },
+        {
+          "time": "Afternoon",
+          "place": "tokyo",
+          "activity": "Tokyo base TBD; luggage and check-in",
+          "status": "planned",
+          "mode": "rail"
+        }
+      ],
+      "day": 20
+    },
+    {
+      "date": "2026-12-31",
+      "region": "Tokyo",
+      "title": "New Year’s Eve",
+      "summary": "Suggested allocation only; final Tokyo schedule and lodging remain unverified.",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "tokyo",
+          "activity": "Base not yet verified",
+          "status": "flexible",
+          "mode": "none"
+        },
+        {
+          "time": "Flexible",
+          "place": "tokyo",
+          "activity": "Flexible daytime / supplies",
+          "status": "flexible",
+          "mode": "rail"
+        },
+        {
+          "time": "Flexible",
+          "place": "shibuya",
+          "activity": "Optional city evening",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "Evening",
+          "place": "tokyo",
+          "activity": "Return to Tokyo area",
+          "status": "flexible",
+          "mode": "rail"
+        }
+      ],
+      "day": 21
+    },
+    {
+      "date": "2027-01-01",
+      "region": "Tokyo",
+      "title": "Hatsumōde",
+      "summary": "Suggested allocation only; final Tokyo schedule and lodging remain unverified.",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "tokyo",
+          "activity": "Base not yet verified",
+          "status": "flexible",
+          "mode": "none"
+        },
+        {
+          "time": "Flexible",
+          "place": "meiji",
+          "activity": "New Year shrine visit option",
+          "status": "flexible",
+          "mode": "rail"
+        },
+        {
+          "time": "Flexible",
+          "place": "asakusa",
+          "activity": "Alternative temple area",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "Evening",
+          "place": "tokyo",
+          "activity": "Return to Tokyo area",
+          "status": "flexible",
+          "mode": "rail"
+        }
+      ],
+      "day": 22
+    },
+    {
+      "date": "2027-01-02",
+      "region": "Tokyo",
+      "title": "Tokyo exploration",
+      "summary": "Suggested allocation only; final Tokyo schedule and lodging remain unverified.",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "tokyo",
+          "activity": "Base not yet verified",
+          "status": "flexible",
+          "mode": "none"
+        },
+        {
+          "time": "Flexible",
+          "place": "ueno",
+          "activity": "Park or museums if open",
+          "status": "flexible",
+          "mode": "rail"
+        },
+        {
+          "time": "Flexible",
+          "place": "akihabara",
+          "activity": "Electronics / shops",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "Evening",
+          "place": "tokyo",
+          "activity": "Return to Tokyo area",
+          "status": "flexible",
+          "mode": "rail"
+        }
+      ],
+      "day": 23
+    },
+    {
+      "date": "2027-01-03",
+      "region": "Tokyo",
+      "title": "Yokohama friend day",
+      "summary": "Suggested allocation only; final Tokyo schedule and lodging remain unverified.",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "tokyo",
+          "activity": "Base not yet verified",
+          "status": "flexible",
+          "mode": "none"
+        },
+        {
+          "time": "Flexible",
+          "place": "yokohama",
+          "activity": "Flexible friend meeting; date not confirmed",
+          "status": "flexible",
+          "mode": "rail"
+        },
+        {
+          "time": "Evening",
+          "place": "tokyo",
+          "activity": "Return to Tokyo area",
+          "status": "flexible",
+          "mode": "rail"
+        }
+      ],
+      "day": 24
+    },
+    {
+      "date": "2027-01-04",
+      "region": "Tokyo",
+      "title": "Fuji weather window opens",
+      "summary": "Suggested allocation only; final Tokyo schedule and lodging remain unverified.",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "tokyo",
+          "activity": "Base not yet verified",
+          "status": "flexible",
+          "mode": "none"
+        },
+        {
+          "time": "Flexible",
+          "place": "tokyo",
+          "activity": "Check visibility and decide day",
+          "status": "flexible",
+          "mode": "rail"
+        },
+        {
+          "time": "Flexible",
+          "place": "shinjuku",
+          "activity": "Tokyo alternative",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "Evening",
+          "place": "tokyo",
+          "activity": "Return to Tokyo area",
+          "status": "flexible",
+          "mode": "rail"
+        }
+      ],
+      "day": 25
+    },
+    {
+      "date": "2027-01-05",
+      "region": "Tokyo",
+      "title": "Possible Mount Fuji outing",
+      "summary": "Suggested allocation only; final Tokyo schedule and lodging remain unverified.",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "tokyo",
+          "activity": "Base not yet verified",
+          "status": "flexible",
+          "mode": "none"
+        },
+        {
+          "time": "Flexible",
+          "place": "kawaguchi",
+          "activity": "Suggested day-trip hub",
+          "status": "flexible",
+          "mode": "rail"
+        },
+        {
+          "time": "Flexible",
+          "place": "lawson",
+          "activity": "Fuji photo stop",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "Flexible",
+          "place": "lake",
+          "activity": "Lake views",
+          "status": "flexible",
+          "mode": "walk"
+        },
+        {
+          "time": "Evening",
+          "place": "tokyo",
+          "activity": "Return to Tokyo area",
+          "status": "flexible",
+          "mode": "rail"
+        }
+      ],
+      "day": 26
+    },
+    {
+      "date": "2027-01-06",
+      "region": "Tokyo",
+      "title": "Flexible Tokyo / Fuji window",
+      "summary": "Suggested allocation only; final Tokyo schedule and lodging remain unverified.",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "tokyo",
+          "activity": "Base not yet verified",
+          "status": "flexible",
+          "mode": "none"
+        },
+        {
+          "time": "Flexible",
+          "place": "shibuya",
+          "activity": "Shopping or Fuji reschedule",
+          "status": "flexible",
+          "mode": "rail"
+        },
+        {
+          "time": "Evening",
+          "place": "tokyo",
+          "activity": "Return to Tokyo area",
+          "status": "flexible",
+          "mode": "rail"
+        }
+      ],
+      "day": 27
+    },
+    {
+      "date": "2027-01-07",
+      "region": "Tokyo",
+      "title": "Flexible Tokyo / Fuji window",
+      "summary": "Suggested allocation only; final Tokyo schedule and lodging remain unverified.",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "tokyo",
+          "activity": "Base not yet verified",
+          "status": "flexible",
+          "mode": "none"
+        },
+        {
+          "time": "Flexible",
+          "place": "asakusa",
+          "activity": "Explore or Fuji reschedule",
+          "status": "flexible",
+          "mode": "rail"
+        },
+        {
+          "time": "Evening",
+          "place": "tokyo",
+          "activity": "Return to Tokyo area",
+          "status": "flexible",
+          "mode": "rail"
+        }
+      ],
+      "day": 28
+    },
+    {
+      "date": "2027-01-08",
+      "region": "Tokyo",
+      "title": "Fuji backup / packing",
+      "summary": "Suggested allocation only; final Tokyo schedule and lodging remain unverified.",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "tokyo",
+          "activity": "Base not yet verified",
+          "status": "flexible",
+          "mode": "none"
+        },
+        {
+          "time": "Flexible",
+          "place": "tokyo",
+          "activity": "Last shopping, packing, Fuji backup only if practical",
+          "status": "flexible",
+          "mode": "rail"
+        },
+        {
+          "time": "Evening",
+          "place": "tokyo",
+          "activity": "Return to Tokyo area",
+          "status": "flexible",
+          "mode": "rail"
+        }
+      ],
+      "day": 29
+    },
+    {
+      "date": "2027-01-09",
+      "region": "Tokyo",
+      "title": "Departure from Japan",
+      "summary": "",
+      "stops": [
+        {
+          "time": "Morning",
+          "place": "tokyo",
+          "activity": "Checkout and luggage buffer; lodging TBD",
+          "status": "planned",
+          "mode": "none"
+        },
+        {
+          "time": "Afternoon",
+          "place": "hnd",
+          "activity": "International check-in and security; departs 17:35",
+          "status": "booked",
+          "mode": "rail"
+        },
+        {
+          "time": "Connection",
+          "place": "dtw",
+          "activity": "Delta connection",
+          "status": "booked",
+          "mode": "flight"
+        },
+        {
+          "time": "Connection",
+          "place": "atl",
+          "activity": "Delta connection",
+          "status": "booked",
+          "mode": "flight"
+        }
+      ],
+      "day": 30
+    },
+    {
+      "date": "2027-01-10",
+      "region": "Travel",
+      "title": "Return to Jacksonville",
+      "summary": "",
+      "stops": [
+        {
+          "time": "00:02",
+          "place": "jax",
+          "activity": "Arrive Jacksonville (local time)",
+          "status": "booked",
+          "mode": "flight"
+        }
+      ],
+      "day": 31
+    }
+  ],
+  "notice": "Times are local; map pins approximate; lines are schematic, not navigational."
+}

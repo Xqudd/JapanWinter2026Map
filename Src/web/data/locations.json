@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "jax",
+    "name": "Jacksonville International Airport",
+    "category": "Flight",
+    "coords": [
+      -81.688,
+      30.494
+    ],
+    "region": "USA",
+    "note": "International departure and return",
+    "precision": "approximate"
+  },
+  {
+    "id": "atl",
+    "name": "Atlanta Airport",
+    "category": "Flight",
+    "coords": [
+      -84.427,
+      33.64
+    ],
+    "region": "USA",
+    "note": "Delta connection",
+    "precision": "approximate"
+  },
+  {
+    "id": "hnd",
+    "name": "Tokyo Haneda Airport",
+    "category": "Flight",
+    "coords": [
+      139.78,
+      35.549
+    ],
+    "region": "Tokyo",
+    "note": "International arrival and departure",
+    "precision": "approximate"
+  },
+  {
+    "id": "ukb",
+    "name": "Kobe Airport",
+    "category": "Flight",
+    "coords": [
+      135.224,
+      34.633
+    ],
+    "region": "Kansai",
+    "note": "Skymark domestic arrival",
+    "precision": "approximate"
+  },
+  {
+    "id": "kobe_hotel",
+    "name": "Hotel Casabella Inn Kobe",
+    "category": "Lodging",
+    "coords": [
+      135.169,
+      34.681
+    ],
+    "region": "Kansai",
+    "note": "Booked Dec 12–13; approximate pin",
+    "precision": "approximate"
+  },
+  {
+    "id": "kobe_st",
+    "name": "JR Kobe Station",
+    "category": "Rail",
+    "coords": [
+      135.178,
+      34.6796
+    ],
+    "region": "Kansai",
+    "note": "Luggage lockers and departure",
+    "precision": "approximate"
+  },
+  {
+    "id": "shin_kobe",
+    "name": "Shin-Kobe / Nunobiki Ropeway",
+    "category": "Nature",
+    "coords": [
+      135.195,
+      34.707
+    ],
+    "region": "Kansai",
+    "note": "Ropeway and waterfall walk; winter conditions",
+    "precision": "approximate"
+  },
+  {
+    "id": "kitano",
+    "name": "Kitano-chō",
+    "category": "Culture",
+    "coords": [
+      135.19,
+      34.702
+    ],
+    "region": "Kansai",
+    "note": "Historic hillside neighborhood",
+    "precision": "approximate"
+  },
+  {
+    "id": "ikuta",
+    "name": "Ikuta Shrine",
+    "category": "Shrine",
+    "coords": [
+      135.191,
+      34.694
+    ],
+    "region": "Kansai",
+    "note": "Central Kobe shrine",
+    "precision": "approximate"
+  },
+  {
+    "id": "beef",
+    "name": "Kobe Beef Steak Sakura",
+    "category": "Food",
+    "coords": [
+      135.188,
+      34.693
+    ],
+    "region": "Kansai",
+    "note": "Lunch target; reservation not verified",
+    "precision": "approximate"
+  },
+  {
+    "id": "chinatown",
+    "name": "Nankinmachi",
+    "category": "Food",
+    "coords": [
+      135.188,
+      34.688
+    ],
+    "region": "Kansai",
+    "note": "Chinatown street food",
+    "precision": "approximate"
+  },
+  {
+    "id": "meriken",
+    "name": "Meriken Park",
+    "category": "Nature",
+    "coords": [
+      135.189,
+      34.682
+    ],
+    "region": "Kansai",
+    "note": "BE KOBE waterfront monument",
+    "precision": "approximate"
+  },
+  {
+    "id": "harbor",
+    "name": "Kobe Harborland / Mosaic",
+    "category": "Shopping",
+    "coords": [
+      135.184,
+      34.68
+    ],
+    "region": "Kansai",
+    "note": "Ferris wheel and free time",
+    "precision": "approximate"
+  },
+  {
+    "id": "ako_st",
+    "name": "Banshū-Akō Station",
+    "category": "Rail",
+    "coords": [
+      134.393,
+      34.757
+    ],
+    "region": "Kansai",
+    "note": "Rail access to Akō",
+    "precision": "approximate"
+  },
+  {
+    "id": "ako_hotel",
+    "name": "Ako Park Hotel",
+    "category": "Lodging",
+    "coords": [
+      134.402,
+      34.737
+    ],
+    "region": "Kansai",
+    "note": "Booked Dec 13–15; approximate pin",
+    "precision": "approximate"
+  },
+  {
+    "id": "ako_castle",
+    "name": "Akō Castle ruins",
+    "category": "Culture",
+    "coords": [
+      134.39,
+      34.748
+    ],
+    "region": "Kansai",
+    "note": "Castle and Gishi heritage",
+    "precision": "approximate"
+  },
+  {
+    "id": "ako_museum",
+    "name": "Akō City Museum of History",
+    "category": "Culture",
+    "coords": [
+      134.39,
+      34.749
+    ],
+    "region": "Kansai",
+    "note": "Gishi history",
+    "precision": "approximate"
+  },
+  {
+    "id": "ako_festival",
+    "name": "Akō Gishi-sai / Oshiro-dori",
+    "category": "Festival",
+    "coords": [
+      134.392,
+      34.752
+    ],
+    "region": "Kansai",
+    "note": "Dec 14 festival; parade timing to verify",
+    "precision": "approximate"
+  },
+  {
+    "id": "himeji_st",
+    "name": "Himeji Station",
+    "category": "Rail",
+    "coords": [
+      134.69,
+      34.827
+    ],
+    "region": "Kansai",
+    "note": "Lockers and rail connection",
+    "precision": "approximate"
+  },
+  {
+    "id": "himeji",
+    "name": "Himeji Castle",
+    "category": "Culture",
+    "coords": [
+      134.694,
+      34.839
+    ],
+    "region": "Kansai",
+    "note": "Castle keep and grounds; no moat boat",
+    "precision": "approximate"
+  },
+  {
+    "id": "engyo",
+    "name": "Mount Shosha / Engyōji",
+    "category": "Shrine",
+    "coords": [
+      134.645,
+      34.876
+    ],
+    "region": "Kansai",
+    "note": "Ropeway and mountain temple",
+    "precision": "approximate"
+  },
+  {
+    "id": "iseya",
+    "name": "Iseya Honten",
+    "category": "Food",
+    "coords": [
+      134.692,
+      34.832
+    ],
+    "region": "Kansai",
+    "note": "Tama Tsubaki sweets; confirm branch",
+    "precision": "approximate"
+  },
+  {
+    "id": "kyoto_st",
+    "name": "Kyoto Station",
+    "category": "Rail",
+    "coords": [
+      135.758,
+      34.985
+    ],
+    "region": "Kansai",
+    "note": "Major rail hub",
+    "precision": "approximate"
+  },
+  {
+    "id": "kyoto_tower_hotel",
+    "name": "Kyoto Tower Hotel",
+    "category": "Lodging",
+    "coords": [
+      135.759,
+      34.987
+    ],
+    "region": "Kansai",
+    "note": "Booked Dec 15–17",
+    "precision": "approximate"
+  },
+  {
+    "id": "bamboo",
+    "name": "Arashiyama Bamboo Grove",
+    "category": "Nature",
+    "coords": [
+      135.672,
+      35.017
+    ],
+    "region": "Kansai",
+    "note": "Early morning walk",
+    "precision": "approximate"
+  },
+  {
+    "id": "kinkaku",
+    "name": "Kinkakuji",
+    "category": "Shrine",
+    "coords": [
+      135.729,
+      35.039
+    ],
+    "region": "Kansai",
+    "note": "Golden Pavilion",
+    "precision": "approximate"
+  },
+  {
+    "id": "kiyomizu",
+    "name": "Kiyomizudera",
+    "category": "Shrine",
+    "coords": [
+      135.785,
+      34.995
+    ],
+    "region": "Kansai",
+    "note": "Temple and hill views",
+    "precision": "approximate"
+  },
+  {
+    "id": "higashiyama",
+    "name": "Ninenzaka / Sannenzaka",
+    "category": "Culture",
+    "coords": [
+      135.78,
+      34.998
+    ],
+    "region": "Kansai",
+    "note": "Historic lanes, lunch",
+    "precision": "approximate"
+  },
+  {
+    "id": "kennin",
+    "name": "Kenninji",
+    "category": "Shrine",
+    "coords": [
+      135.774,
+      35
+    ],
+    "region": "Kansai",
+    "note": "Twin Dragons ceiling",
+    "precision": "approximate"
+  },
+  {
+    "id": "gion",
+    "name": "Gion / Hanamikoji",
+    "category": "Culture",
+    "coords": [
+      135.775,
+      35.003
+    ],
+    "region": "Kansai",
+    "note": "Historic lanes and sword umbrella browsing",
+    "precision": "approximate"
+  },
+  {
+    "id": "samurai",
+    "name": "Samurai Ninja Museum Kyoto",
+    "category": "Culture",
+    "coords": [
+      135.768,
+      35.005
+    ],
+    "region": "Kansai",
+    "note": "Timed entry target; verify reservation and address",
+    "precision": "approximate"
+  },
+  {
+    "id": "nijo",
+    "name": "Nijo Castle",
+    "category": "Culture",
+    "coords": [
+      135.748,
+      35.014
+    ],
+    "region": "Kansai",
+    "note": "Castle; entry cutoff",
+    "precision": "approximate"
+  },
+  {
+    "id": "kakigori",
+    "name": "Kyo Hyoka Tsurara",
+    "category": "Food",
+    "coords": [
+      135.738,
+      35.014
+    ],
+    "region": "Kansai",
+    "note": "Kakigori; verify actual reservation",
+    "precision": "approximate"
+  },
+  {
+    "id": "kyoto_tower",
+    "name": "Kyoto Tower",
+    "category": "Culture",
+    "coords": [
+      135.759,
+      34.987
+    ],
+    "region": "Kansai",
+    "note": "Observation deck",
+    "precision": "approximate"
+  },
+  {
+    "id": "nara_st",
+    "name": "JR Nara Station",
+    "category": "Rail",
+    "coords": [
+      135.819,
+      34.68
+    ],
+    "region": "Kansai",
+    "note": "Rail access",
+    "precision": "approximate"
+  },
+  {
+    "id": "nara_hotel",
+    "name": "Hotel Nikko Nara",
+    "category": "Lodging",
+    "coords": [
+      135.818,
+      34.681
+    ],
+    "region": "Kansai",
+    "note": "Booked Dec 17–19",
+    "precision": "approximate"
+  },
+  {
+    "id": "kasuga",
+    "name": "Kasuga Taisha",
+    "category": "Shrine",
+    "coords": [
+      135.849,
+      34.681
+    ],
+    "region": "Kansai",
+    "note": "Wakamiya grounds",
+    "precision": "approximate"
+  },
+  {
+    "id": "onmatsuri",
+    "name": "Kasuga Wakamiya On-Matsuri",
+    "category": "Festival",
+    "coords": [
+      135.839,
+      34.682
+    ],
+    "region": "Kansai",
+    "note": "Dec 17 procession; viewing point approximate",
+    "precision": "approximate"
+  },
+  {
+    "id": "nara_park",
+    "name": "Nara Park",
+    "category": "Nature",
+    "coords": [
+      135.844,
+      34.685
+    ],
+    "region": "Kansai",
+    "note": "Deer and park walk",
+    "precision": "approximate"
+  },
+  {
+    "id": "horyuji",
+    "name": "Horyuji",
+    "category": "Shrine",
+    "coords": [
+      135.734,
+      34.614
+    ],
+    "region": "Kansai",
+    "note": "Historic wooden temple complex",
+    "precision": "approximate"
+  },
+  {
+    "id": "todaiji",
+    "name": "Todaiji Great Buddha Hall",
+    "category": "Shrine",
+    "coords": [
+      135.84,
+      34.689
+    ],
+    "region": "Kansai",
+    "note": "Great Buddha Hall",
+    "precision": "approximate"
+  },
+  {
+    "id": "kofuku",
+    "name": "Kofukuji",
+    "category": "Shrine",
+    "coords": [
+      135.832,
+      34.683
+    ],
+    "region": "Kansai",
+    "note": "Central Golden Hall; pagoda under restoration",
+    "precision": "approximate"
+  },
+  {
+    "id": "mochi",
+    "name": "Nakatanidou",
+    "category": "Food",
+    "coords": [
+      135.829,
+      34.682
+    ],
+    "region": "Kansai",
+    "note": "Mochi demonstration timing variable",
+    "precision": "approximate"
+  },
+  {
+    "id": "naramachi",
+    "name": "Naramachi Karakuri Toy Museum",
+    "category": "Culture",
+    "coords": [
+      135.83,
+      34.675
+    ],
+    "region": "Kansai",
+    "note": "Traditional toys and old town",
+    "precision": "approximate"
+  },
+  {
+    "id": "she",
+    "name": "HOTEL SHE, KYOTO",
+    "category": "Lodging",
+    "coords": [
+      135.761,
+      34.974
+    ],
+    "region": "Kansai",
+    "note": "Booked Dec 19–21; approximate pin",
+    "precision": "approximate"
+  },
+  {
+    "id": "inari",
+    "name": "Fushimi Inari Taisha",
+    "category": "Shrine",
+    "coords": [
+      135.772,
+      34.967
+    ],
+    "region": "Kansai",
+    "note": "Torii gates and hike",
+    "precision": "approximate"
+  },
+  {
+    "id": "nishiki",
+    "name": "Nishiki Market",
+    "category": "Food",
+    "coords": [
+      135.765,
+      35.005
+    ],
+    "region": "Kansai",
+    "note": "Food and shopping",
+    "precision": "approximate"
+  },
+  {
+    "id": "teramachi",
+    "name": "Teramachi / Shinkyogoku",
+    "category": "Shopping",
+    "coords": [
+      135.768,
+      35.006
+    ],
+    "region": "Kansai",
+    "note": "Free time shopping",
+    "precision": "approximate"
+  },
+  {
+    "id": "pontocho",
+    "name": "Pontocho / Kawaramachi",
+    "category": "Food",
+    "coords": [
+      135.771,
+      35.006
+    ],
+    "region": "Kansai",
+    "note": "Flexible friend meeting area",
+    "precision": "approximate"
+  },
+  {
+    "id": "toji",
+    "name": "Tōji Kōbō-ichi Market",
+    "category": "Festival",
+    "coords": [
+      135.747,
+      34.98
+    ],
+    "region": "Kansai",
+    "note": "Monthly market on 21st",
+    "precision": "approximate"
+  },
+  {
+    "id": "nagoya",
+    "name": "Nagoya Station",
+    "category": "Rail",
+    "coords": [
+      136.882,
+      35.171
+    ],
+    "region": "Chubu",
+    "note": "Shinkansen / Shinano connection",
+    "precision": "approximate"
+  },
+  {
+    "id": "nagano",
+    "name": "Nagano Station",
+    "category": "Rail",
+    "coords": [
+      138.188,
+      36.643
+    ],
+    "region": "Chubu",
+    "note": "Rail and tour meeting area; voucher to verify",
+    "precision": "approximate"
+  },
+  {
+    "id": "nakano_st",
+    "name": "Shinshu-Nakano Station",
+    "category": "Rail",
+    "coords": [
+      138.365,
+      36.745
+    ],
+    "region": "Chubu",
+    "note": "Taxi connection to hotel",
+    "precision": "approximate"
+  },
+  {
+    "id": "nakano_hotel",
+    "name": "Hotel Route-Inn Nakano",
+    "category": "Lodging",
+    "coords": [
+      138.369,
+      36.758
+    ],
+    "region": "Chubu",
+    "note": "Booked Dec 21–23; approximate pin",
+    "precision": "approximate"
+  },
+  {
+    "id": "matsumoto_st",
+    "name": "Matsumoto Station",
+    "category": "Rail",
+    "coords": [
+      137.964,
+      36.23
+    ],
+    "region": "Chubu",
+    "note": "Rail day-trip hub",
+    "precision": "approximate"
+  },
+  {
+    "id": "matsumoto",
+    "name": "Matsumoto Castle",
+    "category": "Culture",
+    "coords": [
+      137.969,
+      36.239
+    ],
+    "region": "Chubu",
+    "note": "Historic castle",
+    "precision": "approximate"
+  },
+  {
+    "id": "nawate",
+    "name": "Nawate-dori / Nakamachi",
+    "category": "Shopping",
+    "coords": [
+      137.97,
+      36.234
+    ],
+    "region": "Chubu",
+    "note": "Old town and food",
+    "precision": "approximate"
+  },
+  {
+    "id": "monkeys",
+    "name": "Jigokudani Snow Monkey Park",
+    "category": "Nature",
+    "coords": [
+      138.463,
+      36.732
+    ],
+    "region": "Chubu",
+    "note": "Booked tour Dec 23; exact pickup/end time not verified",
+    "precision": "approximate"
+  },
+  {
+    "id": "ngo",
+    "name": "Chubu Centrair Airport",
+    "category": "Flight",
+    "coords": [
+      136.805,
+      34.858
+    ],
+    "region": "Chubu",
+    "note": "Domestic flight to Hokkaido",
+    "precision": "approximate"
+  },
+  {
+    "id": "toyoko",
+    "name": "Toyoko Inn Chubu Airport No. 2",
+    "category": "Lodging",
+    "coords": [
+      136.813,
+      34.865
+    ],
+    "region": "Chubu",
+    "note": "Booked Dec 23–24; approximate pin",
+    "precision": "approximate"
+  },
+  {
+    "id": "cts",
+    "name": "New Chitose Airport",
+    "category": "Flight",
+    "coords": [
+      141.692,
+      42.775
+    ],
+    "region": "Hokkaido",
+    "note": "Arrival and group transfer hub",
+    "precision": "approximate"
+  },
+  {
+    "id": "hirafu",
+    "name": "Hirafu Welcome Center",
+    "category": "Transit",
+    "coords": [
+      140.7,
+      42.862
+    ],
+    "region": "Hokkaido",
+    "note": "Resort bus hub",
+    "precision": "approximate"
+  },
+  {
+    "id": "myeco",
+    "name": "My Ecolodge",
+    "category": "Lodging",
+    "coords": [
+      140.721,
+      42.862
+    ],
+    "region": "Hokkaido",
+    "note": "Booked Dec 24–27; approximate pin",
+    "precision": "approximate"
+  },
+  {
+    "id": "ski_rental",
+    "name": "Hirafu rental area",
+    "category": "Ski",
+    "coords": [
+      140.705,
+      42.859
+    ],
+    "region": "Hokkaido",
+    "note": "Vendor/pickup to verify; area marker",
+    "precision": "approximate"
+  },
+  {
+    "id": "hanazono",
+    "name": "Niseko Hanazono",
+    "category": "Ski",
+    "coords": [
+      140.699,
+      42.891
+    ],
+    "region": "Hokkaido",
+    "note": "All-mountain resort area",
+    "precision": "approximate"
+  },
+  {
+    "id": "hirafu_ski",
+    "name": "Grand Hirafu",
+    "category": "Ski",
+    "coords": [
+      140.699,
+      42.861
+    ],
+    "region": "Hokkaido",
+    "note": "Main skiing/snowboarding area",
+    "precision": "approximate"
+  },
+  {
+    "id": "village",
+    "name": "Niseko Village / Hilton",
+    "category": "Ski",
+    "coords": [
+      140.676,
+      42.849
+    ],
+    "region": "Hokkaido",
+    "note": "Christmas event/fireworks target; verify schedule",
+    "precision": "approximate"
+  },
+  {
+    "id": "annupuri",
+    "name": "Niseko Annupuri",
+    "category": "Ski",
+    "coords": [
+      140.645,
+      42.848
+    ],
+    "region": "Hokkaido",
+    "note": "All-mountain resort area",
+    "precision": "approximate"
+  },
+  {
+    "id": "sapporo_st",
+    "name": "Sapporo Station",
+    "category": "Rail",
+    "coords": [
+      141.351,
+      43.068
+    ],
+    "region": "Hokkaido",
+    "note": "Rail and city access",
+    "precision": "approximate"
+  },
+  {
+    "id": "sapporo_hotel",
+    "name": "Sapporo Clark Hotel",
+    "category": "Lodging",
+    "coords": [
+      141.346,
+      43.076
+    ],
+    "region": "Hokkaido",
+    "note": "Booked Dec 27–28; approximate pin",
+    "precision": "approximate"
+  },
+  {
+    "id": "sapporo_market",
+    "name": "Nijo Market / central Sapporo",
+    "category": "Food",
+    "coords": [
+      141.357,
+      43.058
+    ],
+    "region": "Hokkaido",
+    "note": "Seafood / city time, flexible",
+    "precision": "approximate"
+  },
+  {
+    "id": "hakodate_st",
+    "name": "Hakodate Station",
+    "category": "Rail",
+    "coords": [
+      140.726,
+      41.774
+    ],
+    "region": "Hokkaido",
+    "note": "Rail arrival",
+    "precision": "approximate"
+  },
+  {
+    "id": "hakodate_hotel",
+    "name": "Hotel Global View Hakodate",
+    "category": "Lodging",
+    "coords": [
+      140.737,
+      41.773
+    ],
+    "region": "Hokkaido",
+    "note": "Booked Dec 28–30; approximate pin",
+    "precision": "approximate"
+  },
+  {
+    "id": "morning_market",
+    "name": "Hakodate Morning Market",
+    "category": "Food",
+    "coords": [
+      140.725,
+      41.773
+    ],
+    "region": "Hokkaido",
+    "note": "Seafood breakfast",
+    "precision": "approximate"
+  },
+  {
+    "id": "motomachi",
+    "name": "Motomachi / Red Brick Warehouses",
+    "category": "Culture",
+    "coords": [
+      140.713,
+      41.764
+    ],
+    "region": "Hokkaido",
+    "note": "Waterfront and historic district",
+    "precision": "approximate"
+  },
+  {
+    "id": "mt_hakodate",
+    "name": "Mount Hakodate Ropeway",
+    "category": "Nature",
+    "coords": [
+      140.711,
+      41.759
+    ],
+    "region": "Hokkaido",
+    "note": "Night views, weather dependent",
+    "precision": "approximate"
+  },
+  {
+    "id": "goryokaku",
+    "name": "Goryokaku Park",
+    "category": "Culture",
+    "coords": [
+      140.756,
+      41.797
+    ],
+    "region": "Hokkaido",
+    "note": "Star fort and tower",
+    "precision": "approximate"
+  },
+  {
+    "id": "hkd",
+    "name": "Hakodate Airport",
+    "category": "Flight",
+    "coords": [
+      140.822,
+      41.77
+    ],
+    "region": "Hokkaido",
+    "note": "Dec 30 flight to Haneda",
+    "precision": "approximate"
+  },
+  {
+    "id": "tokyo",
+    "name": "Tokyo central area",
+    "category": "Transit",
+    "coords": [
+      139.767,
+      35.681
+    ],
+    "region": "Tokyo",
+    "note": "Tokyo lodging and exact base not confirmed in recovered plan",
+    "precision": "approximate"
+  },
+  {
+    "id": "asakusa",
+    "name": "Sensō-ji / Asakusa",
+    "category": "Shrine",
+    "coords": [
+      139.796,
+      35.714
+    ],
+    "region": "Tokyo",
+    "note": "New Year temple option",
+    "precision": "approximate"
+  },
+  {
+    "id": "shibuya",
+    "name": "Shibuya Crossing",
+    "category": "Shopping",
+    "coords": [
+      139.7,
+      35.659
+    ],
+    "region": "Tokyo",
+    "note": "Flexible Tokyo sightseeing",
+    "precision": "approximate"
+  },
+  {
+    "id": "meiji",
+    "name": "Meiji Jingū",
+    "category": "Shrine",
+    "coords": [
+      139.699,
+      35.676
+    ],
+    "region": "Tokyo",
+    "note": "Hatsumōde option; crowds likely",
+    "precision": "approximate"
+  },
+  {
+    "id": "shinjuku",
+    "name": "Shinjuku",
+    "category": "Shopping",
+    "coords": [
+      139.7,
+      35.69
+    ],
+    "region": "Tokyo",
+    "note": "Flexible city day",
+    "precision": "approximate"
+  },
+  {
+    "id": "akihabara",
+    "name": "Akihabara",
+    "category": "Shopping",
+    "coords": [
+      139.774,
+      35.698
+    ],
+    "region": "Tokyo",
+    "note": "Electronics and shopping",
+    "precision": "approximate"
+  },
+  {
+    "id": "ueno",
+    "name": "Ueno Park",
+    "category": "Nature",
+    "coords": [
+      139.774,
+      35.715
+    ],
+    "region": "Tokyo",
+    "note": "Park and museums; check holiday hours",
+    "precision": "approximate"
+  },
+  {
+    "id": "yokohama",
+    "name": "Yokohama / Minato Mirai",
+    "category": "Culture",
+    "coords": [
+      139.635,
+      35.457
+    ],
+    "region": "Tokyo",
+    "note": "Flexible friend visit; meeting location TBD",
+    "precision": "approximate"
+  },
+  {
+    "id": "kawaguchi",
+    "name": "Kawaguchiko Station",
+    "category": "Rail",
+    "coords": [
+      138.769,
+      35.499
+    ],
+    "region": "Tokyo",
+    "note": "Fuji day-trip hub",
+    "precision": "approximate"
+  },
+  {
+    "id": "lawson",
+    "name": "Lawson Kawaguchiko Ekimae",
+    "category": "Shopping",
+    "coords": [
+      138.769,
+      35.498
+    ],
+    "region": "Tokyo",
+    "note": "Mt Fuji photo stop; respect local access rules",
+    "precision": "approximate"
+  },
+  {
+    "id": "lake",
+    "name": "Lake Kawaguchi",
+    "category": "Nature",
+    "coords": [
+      138.758,
+      35.517
+    ],
+    "region": "Tokyo",
+    "note": "Weather-dependent Fuji view",
+    "precision": "approximate"
+  },
+  {
+    "id": "dtw",
+    "name": "Detroit Metropolitan Airport",
+    "category": "Flight",
+    "coords": [
+      -83.355,
+      42.216
+    ],
+    "region": "USA",
+    "note": "Return Delta connection",
+    "precision": "approximate"
+  }
+]
