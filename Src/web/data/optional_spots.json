@@ -22,5 +22,53 @@
   {
     "place": "yokohama",
     "note": "Friend meeting date flexible"
+  },
+  {
+    "place": "sumo",
+    "note": "Movable Tokyo activity; choose around Fuji weather."
+  },
+  {
+    "place": "akihabara",
+    "note": "Movable Tokyo activity; choose around Fuji weather."
+  },
+  {
+    "place": "gotokuji",
+    "note": "Movable Tokyo activity; choose around Fuji weather."
+  },
+  {
+    "place": "shimokita",
+    "note": "Movable Tokyo activity; choose around Fuji weather."
+  },
+  {
+    "place": "liberty",
+    "note": "Movable Tokyo activity; choose around Fuji weather."
+  },
+  {
+    "place": "takeshita",
+    "note": "Movable Tokyo activity; choose around Fuji weather."
+  },
+  {
+    "place": "shibuya",
+    "note": "Movable Tokyo activity; choose around Fuji weather."
+  },
+  {
+    "place": "hachiko",
+    "note": "Movable Tokyo activity; choose around Fuji weather."
+  },
+  {
+    "place": "himitsudo",
+    "note": "Movable Tokyo activity; choose around Fuji weather."
+  },
+  {
+    "place": "yanaka",
+    "note": "Movable Tokyo activity; choose around Fuji weather."
+  },
+  {
+    "place": "tocho",
+    "note": "Movable Tokyo activity; choose around Fuji weather."
+  },
+  {
+    "place": "lawson",
+    "note": "Movable Tokyo activity; choose around Fuji weather."
   }
 ]
