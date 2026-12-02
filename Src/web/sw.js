@@ -1,4 +1,4 @@
-const SHELL='japanmap-shell-v1',EXTERNAL='japanmap-external-v1';
+const SHELL='japanmap-shell-v2',EXTERNAL='japanmap-external-v1';
 const assets=['./','./index.html','./js/app.js','./styles/shell.css','./data/itinerary.json','./data/locations.json','./data/optional_spots.json','./data/routes.geojson','./manifest.webmanifest','./assets/icons/icon.svg','./assets/icons/icon-192.png','./assets/icons/icon-512.png','./assets/icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(SHELL);await c.addAll(assets);const ext=await caches.open(EXTERNAL);await Promise.allSettled(['https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css','https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js'].map(u=>ext.add(new Request(u,{mode:'no-cors'}))));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('japanmap-')&&![SHELL,EXTERNAL].includes(k))await caches.delete(k);await self.clients.claim()})()));
